@@ -309,28 +309,29 @@ export function useConstants() {
         "A multi-tenant platform that connects a central warehouse with multiple retail shops, covering distribution, sales, customer credit and analytics in one place.",
       audience: "Warehouse admins, shop owners and their employees",
       overview:
-        "The warehouse sends stock to each shop, shop staff sell from it, and owners see inventory, credit and profit across every shop. Ordering and reporting stay central, while each shop only sees its own data.",
+        "Warehouses and retail shops run on disconnected tools, with customer credit tracked informally across paper and memory. This platform connects the central warehouse with every shop in one system, so owners see inventory, credit and profit across all shops while each shop sees only its own data. Ordering and reporting stay central, and sales keep working even when a shop's connection drops.",
       highlights: [
         {
           icon: "offline",
           title: "Keeps working offline",
-          text: "An offline-first PWA. Sales and stock changes queue in IndexedDB and sync with conflict resolution when the connection comes back.",
+          text: "An offline-first PWA. Sales and stock changes queue in IndexedDB and replay with conflict resolution when the connection comes back, so a shop never stops selling.",
         },
         {
           icon: "ledger",
           title: "Customer credit you can audit",
-          text: "Partial payments, debt tracking and aging reports, with FIFO payment allocation on an immutable ledger.",
+          text: "Partial payments, debt tracking and aging reports run on an immutable ledger. FIFO payment allocation keeps every balance auditable as debts age and payments arrive.",
         },
         {
           icon: "chart",
           title: "Profit reports that stay correct",
-          text: "Weighted-average costing with a snapshot on every transaction, so past sales and profit don't shift when prices change.",
+          text: "Weighted-average costing snapshots each transaction's cost at the time of sale. Past profit stays correct even when supplier prices change later.",
         },
       ],
       built: [
         "The multi-tenant model for warehouse admins, shop owners and employees.",
-        "The distribution flow end to end: order, approval, shipment, receipt and stock sync, each step in a transaction.",
-        "Role-based access, multilingual support, analytics dashboards and audit logging.",
+        "The distribution flow end to end: order, approval, shipment, receipt and stock sync, each step in a transaction, with safeguards against negative stock and invalid updates.",
+        "IndexedDB queues offline POS sales and stock changes for replay on reconnect, plus FIFO allocation, debt tracking, aging reports, immutable ledgers and moving-average costing snapshots.",
+        "Role-based access control, multilingual support, analytics dashboards and audit logging.",
       ],
       techStack: [
         "Next.js",
@@ -359,29 +360,29 @@ export function useConstants() {
         "A multi-tenant sports booking platform for the Syrian community, live as Syria Sport on SportBooker.",
       audience: "Players, operators and admins",
       overview:
-        "Each organization runs on its own subdomain. Players make bookings, operators manage schedules, and admins manage users and roles.",
+        "Multi-tenant sports booking for the Syrian community, live as Syria Sport. Each organization runs on its own subdomain, so clubs stay isolated. Players book sessions, operators manage schedules, and admins manage users and roles across the platform.",
       highlights: [
         {
           icon: "tenants",
           title: "A subdomain per organization",
-          text: "Tenant-based routing on subdomains, with role-based access for players, operators and admins.",
+          text: "Each organization runs on its own subdomain, keeping clubs isolated. Role-based access separates players, operators and admins on every tenant.",
         },
         {
           icon: "language",
           title: "English and Arabic",
-          text: "Multilingual support through i18n, so the community can use the app in either language.",
+          text: "i18n serves the app in English and Arabic. The Syrian community can use SportBooker in the language they prefer.",
         },
         {
           icon: "stack",
           title: "Frontend and backend",
-          text: "React features on the frontend, plus NestJS APIs, PostgreSQL migrations, seed data and auth flows on the backend.",
+          text: "React powers the responsive frontend. NestJS APIs, PostgreSQL migrations and seed data handle bookings, schedules and auth flows on the backend.",
         },
       ],
       built: [
-        "Responsive screens for players, operators and admins.",
-        "API integration for authentication, bookings, schedules and user management.",
-        "Shared state with Zustand and reusable components.",
-        "Performance improvements and bug fixes.",
+        "Responsive UIs for players, operators and admins.",
+        "REST API integration for authentication, bookings, schedules and user management.",
+        "Reusable React components with Zustand for centralized state.",
+        "NestJS backend services, PostgreSQL database design, migrations and seed data.",
       ],
       techStack: [
         "React",
@@ -408,22 +409,22 @@ export function useConstants() {
         "An online store with a customer storefront and an admin dashboard, built as a personal project.",
       audience: "Shoppers and store admins",
       overview:
-        "Customers browse the catalog with filters, add items to a cart, check out and review past orders. Admins manage products and users from their own dashboard.",
+        "A customer storefront plus an admin dashboard, built as a personal project. Shoppers browse the catalog with filters, add items to a cart, check out and review past orders. Store admins manage products and users from their own dashboard.",
       highlights: [
         {
           icon: "cart",
           title: "The whole shopping flow",
-          text: "Product catalog with filters, cart and checkout.",
+          text: "Shoppers browse a filtered catalog and add items to a cart. Checkout completes the order end to end.",
         },
         {
           icon: "account",
           title: "Customer accounts",
-          text: "Sign-in and order history for each customer.",
+          text: "Customers can sign in to their accounts. Order history lets them review every past purchase.",
         },
         {
           icon: "admin",
           title: "Admin dashboard",
-          text: "Create, edit and delete products and users.",
+          text: "Admins create, edit and delete products from the dashboard. User management keeps customer accounts under control.",
         },
       ],
       built: [
