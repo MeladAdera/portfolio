@@ -444,6 +444,44 @@ export function useConstants() {
       githubLink: "https://github.com/MeladAdera/shopverse--front-end",
       githubLinkBackend: "https://github.com/MeladAdera/shopverse-backend",
     },
+    {
+      slug: "joho",
+      title: "J.H.O Atelier & Lab",
+      status: "Live product",
+      cardColor: "#DB2777",
+      summary:
+        "A three-page digital experience that transforms a bespoke clothing label’s creative identity into an immersive brand journey, from the first sketch to the finished garment.",
+      intro:
+        "Turning a clothing label into a digital experience that tells its story, showcases its creations, and connects visitors with the creative process behind every garment.",
+      audience: "Shoppers and bespoke commission clients",
+      overview:
+        "J.H.O Atelier & Lab is a bespoke clothing brand website built as a distinctive digital identity rather than a conventional storefront. It unfolds across three connected pages — an animated idea-to-garment journey on Home, a curated clothing archive on Collection, and an interactive Three.js recreation of the brand’s creative room in My Little World — all bilingual in English and Arabic.",
+      highlights: [
+        {
+          icon: "language",
+          title: "Arabic and English",
+          text: "The experience is fully bilingual through next-intl with page-level translation files and content validation. English and Arabic readers share one consistent source of truth.",
+        },
+        {
+          icon: "stack",
+          title: "Next.js frontend",
+          text: "Built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, GSAP, Three.js, and next-intl. Frontend only, no backend.",
+        },
+        {
+          icon: "account",
+          title: "Creative brand identity",
+          text: "The visual language blends ateliers, design archives, and laboratories through numbered stages, specimen references, and technical annotations. Components are organized by page to keep each experience self-contained.",
+        },
+      ],
+      built: [
+        "A GSAP timeline transforms a hand-drawn sketch into a polished vector and finally a photograph of the finished garment, with manual pause and replay controls.",
+        "An interactive Three.js diorama recreates the brand’s creative room with five camera waypoints, drag-to-orbit controls, scroll-based zoom, and Three.js pinned to v0.149.0 for consistent lighting and color.",
+        "A curated collection archive guides visitors through clothing divisions, seasons, and individual designs with fit information and editorial presentation.",
+        "Page-level English and Arabic translations via next-intl, with a pre-build validation script checking translation consistency and image paths.",
+      ],
+      techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP", "Three.js", "next-intl"],
+      urlLink: "https://j-h-o.vercel.app/en",
+    },
   ];
 
   // `project` links a role to its case study, which also reads its role and dates from here

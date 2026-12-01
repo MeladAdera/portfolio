@@ -103,7 +103,6 @@ const props = defineProps({
         />
         <p class="now-building">
           <span>Available</span>
-          <span>for new projects</span>
         </p>
       </div>
     </section>
