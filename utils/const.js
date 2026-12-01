@@ -451,7 +451,7 @@ export function useConstants() {
     {
       role: "Full Stack Developer",
       company: "Inventory Distribution System",
-      duration: "May 2026 – Present",
+      duration: "May 2026 – Dec 2026",
       summary:
         "Multi-tenant warehouse and retail platform that keeps working offline.",
       project: "inventory",

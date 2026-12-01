@@ -33,8 +33,8 @@ const props = defineProps({
             alt="Melad Adera working at a laptop"
           />
           <p class="now-building">
-            <span>Now building</span>
-            <span>Inventory Distribution System</span>
+            <span>Available</span>
+            <span>for new projects</span>
           </p>
         </div>
         <p class="eyebrow">Hi, I'm Melad Adera</p>
@@ -102,8 +102,8 @@ const props = defineProps({
           alt="Melad Adera working at a laptop"
         />
         <p class="now-building">
-          <span>Now building</span>
-          <span>Inventory Distribution System</span>
+          <span>Available</span>
+          <span>for new projects</span>
         </p>
       </div>
     </section>
