@@ -482,6 +482,55 @@ export function useConstants() {
       techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP", "Three.js", "next-intl"],
       urlLink: "https://j-h-o.vercel.app/en",
     },
+    {
+      slug: "masahat-amal",
+      title: "Masahat Amal · Hope Space",
+      status: "Live · version one",
+      cardColor: "#166534",
+      summary:
+        "A calm, Arabic-first place where Syrians write about their cities: wishes, needs and what got better. Moderated, private by design.",
+      intro:
+        "An independent place where every Syrian can write about their city: what they wish for, what it needs, and what is getting better.",
+      audience: "Syrians writing about their cities, volunteers and people who need help",
+      overview:
+        "Voices about daily life in Syria are scattered across social media, mixed with politics and noise. Masahat Amal is one quiet place about cities and small, real things, where people are never ranked, scored or tracked. Each city has a tree, and every post is a leaf: a wish, a need or something that got better. Anyone can plant a leaf with no account, an admin reads it before it is published, and others tap \u00abme too\u00bb to say they feel the same. A free services feature connects volunteers such as doctors, teachers, lawyers and translators with people who need their help. I designed and built it alone in about three days.",
+      highlights: [
+        {
+          icon: "account",
+          title: "Private by design",
+          text: "No IP addresses are stored. The browser keeps a random id and the API stores only a salted HMAC hash of it, used to limit posts to 5 a day and votes to one per leaf.",
+        },
+        {
+          icon: "language",
+          title: "Arabic first, ready for more",
+          text: "Right-to-left layout with logical CSS, city names stored as JSON per language, and all text in message files, so adding a language does not mean rewriting pages.",
+        },
+        {
+          icon: "admin",
+          title: "Moderation before publishing",
+          text: "Every leaf starts as pending. The admin screen has keyboard shortcuts, undo and a confirm step before delete. Volunteers are matched with help requests by hand to avoid spam and fake profiles.",
+        },
+      ],
+      built: [
+        "Product, design and full-stack development, alone, from the idea to version one online with 14 cities.",
+        "A scrolling home story of five full-screen chapters: a growing vine, a dot map of Syria as the city picker, and a tree that blooms at the end. It respects reduced motion and works without JavaScript.",
+        "A shareable Story image (1080 x 1920) drawn with canvas in the browser, because next/og breaks Arabic free text. Every leaf also has its own link and preview card for WhatsApp and Telegram.",
+        "A NestJS API with plain SQL on PostgreSQL (controller, service, repository), unit tested with Vitest, plus the volunteer and help-request flow and the admin area.",
+        "Fixed a scroll-snap rule that followed users to other pages, because Next.js keeps a page you left hidden in the document.",
+      ],
+      techStack: [
+        "Next.js",
+        "NestJS",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "next-intl",
+        "Vitest",
+        "Vercel",
+        "Neon",
+      ],
+      urlLink: "https://hope-space.vercel.app/",
+    },
   ];
 
   // `project` links a role to its case study, which also reads its role and dates from here
