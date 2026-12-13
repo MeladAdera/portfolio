@@ -447,8 +447,25 @@ nav#nav-bar {
       }
     }
 
+    // the big size needs its own line height, or two lines overlap
+    h1 {
+      @apply lg:leading-[1.1];
+    }
+
     .lead {
       @apply max-w-xl lg:text-[19px] lg:leading-[1.65];
+    }
+
+    // the caret takes no width, so it can't push the text around
+    .type-caret {
+      @apply inline-block w-0 h-[1em] align-text-bottom border-r-2 border-current;
+      animation: caret-blink 1s step-end infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .type-caret {
+        @apply hidden;
+      }
     }
 
     .hero-actions {
@@ -1507,5 +1524,11 @@ nav#nav-bar {
 
   svg {
     @apply w-6 h-6;
+  }
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
   }
 }

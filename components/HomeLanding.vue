@@ -19,6 +19,24 @@ const props = defineProps({
     default: () => [],
   },
 });
+
+// typewriter greeting: the server renders the full line, the browser retypes it
+const greeting = "Hi 👋, I'm Melad Adera";
+const letters = Array.from(greeting); // keeps the emoji in one piece
+const count = ref(letters.length);
+const typed = computed(() => letters.slice(0, count.value).join(""));
+const untyped = computed(() => letters.slice(count.value).join(""));
+
+let timer;
+onMounted(() => {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  count.value = 0;
+  timer = setInterval(() => {
+    count.value += 1;
+    if (count.value >= letters.length) clearInterval(timer);
+  }, 80);
+});
+onBeforeUnmount(() => clearInterval(timer));
 </script>
 <template>
   <div class="page home">
@@ -37,15 +55,20 @@ const props = defineProps({
             <span>for new projects</span>
           </p>
         </div>
-        <p class="eyebrow">Hi, I'm Melad Adera</p>
-        <h1>I build web apps end to end.</h1>
-        <p class="lead">
-          Full stack developer with 2+ years in React, Next.js and TypeScript on
-          the frontend and NestJS and PostgreSQL on the backend.
-          <span class="hidden sm:inline"
-            >Recent work includes a multi-tenant inventory platform, a sports
-            booking system and an online store.</span
+        <p class="eyebrow">
+          <span class="sr-only">{{ greeting }}</span>
+          <!-- the untyped part stays invisible so the line never changes size -->
+          <span aria-hidden="true"
+            >{{ typed }}<span class="type-caret"></span
+            ><span class="invisible">{{ untyped }}</span></span
           >
+        </p>
+        <h1>I turn ideas into working web apps.</h1>
+        <p class="lead">
+          I'm a Software Engineer helping individuals and businesses get online.
+          I use my experience in React, Next.js and TypeScript on the frontend
+          and Node.js, NestJS and PostgreSQL on the backend to build websites and
+          web apps that work well.
         </p>
         <div class="hero-actions">
           <NuxtLink href="/projects" class="btn-primary">
