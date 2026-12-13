@@ -65,10 +65,10 @@ onBeforeUnmount(() => clearInterval(timer));
         </p>
         <h1>I turn ideas into working web apps.</h1>
         <p class="lead">
-          I'm a Software Engineer helping individuals and businesses get online.
-          I use my experience in React, Next.js and TypeScript on the frontend
-          and Node.js, NestJS and PostgreSQL on the backend to build websites and
-          web apps that work well.
+          I'm a Software Engineer, and I build complete web solutions, from the
+          screen your visitors see to the system behind it. My experience covers
+          React, Next.js, TypeScript, Node.js, NestJS and PostgreSQL, and I use
+          it to help people and businesses grow online.
         </p>
         <div class="hero-actions">
           <NuxtLink href="/projects" class="btn-primary">
